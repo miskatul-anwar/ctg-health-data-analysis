@@ -1,0 +1,4 @@
+{
+  "name": "Chittagong Health Data Enricher",
+  "description": "A smart CSV processing tool that corrects spelling errors and enriches address data with administrative boundaries (Division, District, City Corp, Ward/Union) using Google Gemini and Search."
+}
